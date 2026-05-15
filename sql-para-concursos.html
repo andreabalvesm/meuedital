@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SQL para Concursos – Mapas de TI da Deia</title>
+    <meta name="description" content="Domine SQL para concursos públicos com videoaulas e mapas mentais focados no que realmente cai nas provas.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="curso.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Mapas de TI da Deia <span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html#beneficios">Benefícios</a></li>
+                <li><a href="index.html#conteudo">Conteúdo</a></li>
+                <li><a href="index.html#depoimentos">Depoimentos</a></li>
+                <li class="dropdown">
+                    <a href="#">Cursos <span class="arrow">&#9660;</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="sql-para-concursos.html">SQL para Concursos</a></li>
+                        <li><a href="banco-de-dados-para-concursos.html">Banco de Dados para Concursos</a></li>
+                    </ul>
+                </li>
+                <li><a href="index.html#faq">FAQ</a></li>
+            </ul>
+            <a href="#oferta" class="cta-button nav-cta">Quero Aprender SQL</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="curso-hero">
+        <div class="container curso-hero-container">
+            <div class="curso-hero-content">
+                <span class="badge">Videoaulas + Mapas Mentais</span>
+                <h1>SQL para Concursos:<br><span class="highlight">Do Zero ao Gabarito</span></h1>
+                <p class="curso-hero-sub">Aprenda exatamente o que as bancas cobram de SQL — sem enrolação, sem pré-requisito de programação. O conteúdo certo, na ordem certa, para você resolver questões com segurança.</p>
+                <ul class="curso-hero-bullets">
+                    <li><i class="fas fa-check-circle"></i> Cobre FGV, Cebraspe, FCC e Cesgranrio</li>
+                    <li><i class="fas fa-check-circle"></i> Do SELECT básico ao JOIN avançado</li>
+                    <li><i class="fas fa-check-circle"></i> Resolução de questões comentadas</li>
+                    <li><i class="fas fa-check-circle"></i> Acesso imediato após a compra</li>
+                </ul>
+                <div class="hero-buttons">
+                    <a href="#oferta" class="cta-button pulse">Quero Aprender SQL Agora</a>
+                    <a href="#conteudo-curso" class="secondary-button">Ver o Conteúdo</a>
+                </div>
+            </div>
+            <div class="curso-hero-badge-box">
+                <div class="big-icon-box">
+                    <i class="fas fa-database"></i>
+                    <h3>SQL para<br>Concursos</h3>
+                    <div class="badge-pills">
+                        <span>SELECT</span>
+                        <span>JOIN</span>
+                        <span>GROUP BY</span>
+                        <span>Subquery</span>
+                        <span>DDL / DML</span>
+                        <span>Transações</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg-glow"></div>
+    </header>
+
+    <!-- Para quem é -->
+    <section class="curso-for-whom">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Este curso é para você se...</h2>
+            </div>
+            <div class="for-whom-grid">
+                <div class="for-whom-card yes">
+                    <i class="fas fa-user-check"></i>
+                    <p>Está estudando para concursos que cobram SQL no edital (Receita Federal, TCU, CGU, Banco do Brasil, etc.)</p>
+                </div>
+                <div class="for-whom-card yes">
+                    <i class="fas fa-user-check"></i>
+                    <p>Nunca programou na vida e acha que SQL é complicado demais</p>
+                </div>
+                <div class="for-whom-card yes">
+                    <i class="fas fa-user-check"></i>
+                    <p>Já estudou SQL mas trava nas questões de prova por falta de prática dirigida</p>
+                </div>
+                <div class="for-whom-card yes">
+                    <i class="fas fa-user-check"></i>
+                    <p>Quer revisar rápido antes da prova sem reler livros inteiros</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conteúdo -->
+    <section class="curso-content" id="conteudo-curso">
+        <div class="container">
+            <div class="section-header center">
+                <h2>O Que Você Vai Aprender</h2>
+                <p>Conteúdo 100% alinhado com o que as bancas cobram</p>
+            </div>
+            <div class="modules-grid">
+                <div class="module-card">
+                    <i class="fas fa-play-circle"></i>
+                    <h3>Módulo 1: Fundamentos</h3>
+                    <ul>
+                        <li>O que é SQL e por que cai na prova</li>
+                        <li>DDL: CREATE, ALTER, DROP</li>
+                        <li>DML: INSERT, UPDATE, DELETE</li>
+                        <li>SELECT e a cláusula WHERE</li>
+                    </ul>
+                </div>
+                <div class="module-card">
+                    <i class="fas fa-filter"></i>
+                    <h3>Módulo 2: Consultas</h3>
+                    <ul>
+                        <li>ORDER BY e DISTINCT</li>
+                        <li>Funções de agregação: COUNT, SUM, AVG, MAX, MIN</li>
+                        <li>GROUP BY e HAVING</li>
+                        <li>Operadores: LIKE, BETWEEN, IN, IS NULL</li>
+                    </ul>
+                </div>
+                <div class="module-card">
+                    <i class="fas fa-link"></i>
+                    <h3>Módulo 3: JOINs</h3>
+                    <ul>
+                        <li>INNER JOIN</li>
+                        <li>LEFT / RIGHT / FULL OUTER JOIN</li>
+                        <li>CROSS JOIN e AUTO JOIN</li>
+                        <li>Questões resolvidas de bancas</li>
+                    </ul>
+                </div>
+                <div class="module-card">
+                    <i class="fas fa-code-branch"></i>
+                    <h3>Módulo 4: Avançado</h3>
+                    <ul>
+                        <li>Subconsultas correlacionadas</li>
+                        <li>EXISTS e NOT EXISTS</li>
+                        <li>Views e Stored Procedures</li>
+                        <li>Índices e performance</li>
+                    </ul>
+                </div>
+                <div class="module-card">
+                    <i class="fas fa-lock"></i>
+                    <h3>Módulo 5: Controle</h3>
+                    <ul>
+                        <li>DCL: GRANT e REVOKE</li>
+                        <li>Transações: COMMIT e ROLLBACK</li>
+                        <li>Propriedades ACID</li>
+                        <li>Nível de isolamento</li>
+                    </ul>
+                </div>
+                <div class="module-card bonus">
+                    <i class="fas fa-gift"></i>
+                    <h3>Bônus: Questões Comentadas</h3>
+                    <ul>
+                        <li>+50 questões comentadas das principais bancas: FGV, Cebraspe e FCC.</li>
+                        <li>Resolução passo a passo</li>
+                        <li>Mapas mentais de cada módulo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section class="curso-diferenciais">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Por Que Este Curso é Diferente</h2>
+            </div>
+            <div class="diferenciais-grid">
+                <div class="diferencial-card">
+                    <div class="icon-box">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Foco em Provas</h3>
+                    <p>Nada de teoria desnecessária. Cada aula foi construída em cima de questões reais de bancas — você aprende para gabaritar, não para virar DBA.</p>
+                </div>
+                <div class="diferencial-card">
+                    <div class="icon-box">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Revisão Turbo</h3>
+                    <p>Os mapas mentais permitem revisar todo o conteúdo de SQL em menos de 30 minutos na véspera da prova.</p>
+                </div>
+                <div class="diferencial-card">
+                    <div class="icon-box">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Linguagem Simples</h3>
+                    <p>Sem jargão de programação. Feito por quem passou em concurso e sabe como a banca pensa — não por um desenvolvedor de software.</p>
+                </div>
+                <div class="diferencial-card">
+                    <div class="icon-box">
+                        <i class="fas fa-infinity"></i>
+                    </div>
+                    <h3>Acesso imediato após o pagamento</h3>
+                    <p>Comprou uma vez, acessa para sempre. Incluindo todas as atualizações futuras de conteúdo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quebra de Objeções -->
+    <section class="curso-objections">
+        <div class="container">
+            <div class="section-header center">
+                <h2>O Que Está te Impedindo?</h2>
+                <p>Deixa eu responder as dúvidas mais comuns</p>
+            </div>
+            <div class="objections-list">
+                <div class="objection-item">
+                    <div class="objection-question">
+                        <i class="fas fa-quote-left"></i>
+                        <h4>"Nunca programei na vida. Consigo aprender SQL?"</h4>
+                    </div>
+                    <div class="objection-answer">
+                        <i class="fas fa-check-circle"></i>
+                        <p>SQL de concurso <strong>não é programação</strong>. É uma linguagem de consulta com lógica simples de ler e entender em português. O curso começa do absoluto zero e avança no ritmo certo. Centenas de alunos sem background técnico passaram em provas usando exatamente esse material.</p>
+                    </div>
+                </div>
+                <div class="objection-item">
+                    <div class="objection-question">
+                        <i class="fas fa-quote-left"></i>
+                        <h4>"SQL cai mesmo no meu concurso?"</h4>
+                    </div>
+                    <div class="objection-answer">
+                        <i class="fas fa-check-circle"></i>
+                        <p>SQL está presente nos editais de <strong>praticamente todos os cargos de TI</strong> em concursos federais e estaduais. Receita Federal, TCU, CGU, Banco do Brasil, SERPRO, DATAPREV — todos cobram SQL. Se você está em TI, SQL é obrigatório.</p>
+                    </div>
+                </div>
+                <div class="objection-item">
+                    <div class="objection-question">
+                        <i class="fas fa-quote-left"></i>
+                        <h4>"Não tenho tempo para mais um curso."</h4>
+                    </div>
+                    <div class="objection-answer">
+                        <i class="fas fa-check-circle"></i>
+                        <p>O curso foi desenhado para quem tem pouco tempo. Aulas objetivas de 5 a 15 minutos. Você pode aprender SQL no trajeto do trabalho, no intervalo do almoço. E na véspera da prova, o mapa mental cobre tudo em meia hora.</p>
+                    </div>
+                </div>
+                <div class="objection-item">
+                    <div class="objection-question">
+                        <i class="fas fa-quote-left"></i>
+                        <h4>"Já tentei aprender SQL antes e não consegui."</h4>
+                    </div>
+                    <div class="objection-answer">
+                        <i class="fas fa-check-circle"></i>
+                        <p>O problema não é você — é o método. Cursos de SQL para desenvolvedores ensinam a <em>criar sistemas</em>. Aqui você aprende a <strong>resolver questões de prova</strong>. É uma abordagem completamente diferente, e é isso que faz a diferença na hora da prova.</p>
+                    </div>
+                </div>
+                <div class="objection-item">
+                    <div class="objection-question">
+                        <i class="fas fa-quote-left"></i>
+                        <h4>"E se eu não gostar do curso?"</h4>
+                    </div>
+                    <div class="objection-answer">
+                        <i class="fas fa-check-circle"></i>
+                        <p>Você tem <strong>7 dias de garantia incondicional</strong>. Se por qualquer motivo não gostar, é só pedir o reembolso e devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="testimonials" id="depoimentos-curso">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Quem já usou, aprova</h2>
+            </div>
+            <div class="testimonials-image">
+                <img src="assets/1.jpg" alt="Depoimento 1" />
+                <img src="assets/2.jpg" alt="Depoimento 2" />
+                <img src="assets/3.jpg" alt="Depoimento 3" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Oferta -->
+    <section class="offer" id="oferta">
+        <div class="container center-content">
+            <div class="offer-card">
+                <div class="offer-header">
+                    <span class="badge">Oferta por Tempo Limitado</span>
+                    <h3>SQL para Concursos</h3>
+                    <p>Videoaulas + Questões Comentadas</p>
+                </div>
+                <div class="price-container">
+                    <div class="current-price">
+                        <span class="currency">R$</span>
+                        <span class="amount">57</span>
+                        <span class="cents">,00</span>
+                    </div>
+                    <p class="installments">ou 5x de R$ 12,62</p>
+                </div>
+                <ul class="offer-features">
+                    <li><i class="fas fa-check"></i> Módulos do zero ao avançado</li>
+                    <li><i class="fas fa-check"></i> Vídeoaulas</li>
+                    <li><i class="fas fa-check"></i> +50 questões de bancas comentadas</li>
+                    <li><i class="fas fa-check"></i> Atualizações gratuitas por 1 ano</li>
+                    <li><i class="fas fa-check"></i> Acesso imediato após o pagamento</li>
+                    <li><i class="fas fa-check"></i> 7 dias de garantia incondicional</li>
+                </ul>
+                <a href="https://pay.kiwify.com.br/yxijzPb" class="cta-button big-cta pulse">Quero Gabaritar SQL Agora</a>
+                <div class="guarantee-badge">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Compra 100% Segura · 7 dias de garantia</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Perguntas Frequentes</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Como recebo o acesso?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Imediatamente após a confirmação do pagamento você recebe o link de acesso por e-mail.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Serve para concurso estadual também?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim. O conteúdo cobre o que é cobrado pelas principais bancas (FGV, Cebraspe, FCC, Cesgranrio) tanto em concursos federais quanto estaduais.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Preciso instalar algum programa?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Não. Tudo é online. Você acessa pelo computador, tablet ou celular, onde e quando quiser.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Por quanto tempo tenho acesso?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>O acesso é vitalício. Você também recebe atualizações gratuitas por 1 ano.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <section class="footer-cta">
+        <div class="container center">
+            <h2>Não deixe SQL te tirar pontos na prova.</h2>
+            <p>Comece agora e chegue na prova com confiança.</p>
+            <a href="#oferta" class="cta-button pulse">Garantir Meu Acesso</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

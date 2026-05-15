@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco de Dados para Concursos – Mapas de TI da Deia</title>
+    <meta name="description" content="Domine Banco de Dados para concursos públicos com mapas mentais e videoaulas focados no que realmente cai nas provas.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="curso.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Mapas de TI da Deia <span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html#beneficios">Benefícios</a></li>
+                <li><a href="index.html#conteudo">Conteúdo</a></li>
+                <li><a href="index.html#depoimentos">Depoimentos</a></li>
+                <li class="dropdown">
+                    <a href="#">Cursos <span class="arrow">&#9660;</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="sql-para-concursos.html">SQL para Concursos</a></li>
+                        <li><a href="banco-de-dados-para-concursos.html">Banco de Dados para Concursos</a></li>
+                    </ul>
+                </li>
+                <li><a href="index.html#faq">FAQ</a></li>
+            </ul>
+            <a href="#oferta" class="cta-button nav-cta">Quero Aprender BD</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="curso-hero">
+        <div class="container curso-hero-container">
+            <div class="curso-hero-content">
+                <span class="badge">Mapas Mentais + Teoria Dirigida</span>
+                <h1>Banco de Dados para Concursos:<br><span class="highlight">Entenda de Vez e Marque a Certa</span></h1>
+                <p class="curso-hero-sub">De modelagem relacional a comandos SQL - todo o conteúdo de Banco de Dados que as bancas adoram cobrar, organizado para você absorver rápido e não esquecer na hora da prova.</p>
+                <ul class="curso-hero-bullets">
+                    <li><i class="fas fa-check-circle"></i> Cobre FGV, Cebraspe, FCC e Cesgranrio</li>
+                    <li><i class="fas fa-check-circle"></i> Modelagem, normalização, SQL e NoSQL</li>
+                    <li><i class="fas fa-check-circle"></i> Mapas mentais para revisão rápida</li>
+                    <li><i class="fas fa-check-circle"></i> Acesso imediato após a compra</li>
+                </ul>
+                <div class="hero-buttons">
+                    <a href="#oferta" class="cta-button pulse">Quero Dominar BD Agora</a>
+                    <a href="#conteudo-curso" class="secondary-button">Ver o Conteúdo</a>
+                </div>
+            </div>
+            <div class="curso-hero-badge-box">
+                <div class="big-icon-box">
+                    <i class="fas fa-server"></i>
+                    <h3>Banco de Dados<br>para Concursos</h3>
+                    <div class="badge-pills">
+                        <span>Modelagem ER</span>
+                        <span>Normalização</span>
+                        <span>ACID</span>
+                        <span>NoSQL</span>
+                        <span>Índices</span>
+                        <span>Transações</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg-glow"></div>
+    </header>
+
+    <!-- Para quem é -->
+    <section class="curso-for-whom">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Este curso é para você se...</h2>
+            </div>
+            <div class="for-whom-grid">
+                <div class="for-whom-card yes">
+                    <i class="fas fa-user-check"></i>
+                    <p>Está estudando para concursos com BD no edital e se perde em normalização, modelagem e transações</p>
+                </div>
+                <div class="for-whom-card yes">
+                    <i class="fas fa-user-check"></i>
+                    <p>Sabe decorar conceitos mas não consegue responder questões que misturam dois ou mais assuntos</p>
+                </div>
+                <div class="for-whom-card yes">
+                    <i class="fas fa-user-check"></i>
+                    <p>Quer entender a diferença entre banco relacional e NoSQL sem precisar virar analista de dados</p>
+                </div>
+                <div class="for-whom-card yes">
+                    <i class="fas fa-user-check"></i>
+                    <p>Precisa revisar um conteúdo enorme em pouco tempo antes da prova</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conteúdo -->
+    <section class="curso-content" id="conteudo-curso">
+        <div class="container">
+            <div class="section-header center">
+                <h2>O Que Você Vai Aprender</h2>
+                <p>Do modelo conceitual ao banco em produção — tudo o que cai</p>
+            </div>
+            <div class="modules-grid">
+                <div class="module-card">
+                    <i class="fas fa-project-diagram"></i>
+                    <h3>Módulo 1 — Modelagem</h3>
+                    <ul>
+                        <li>Modelo Conceitual e Entidade-Relacionamento (ER)</li>
+                        <li>Entidades, atributos e relacionamentos</li>
+                        <li>Cardinalidade (1:1, 1:N, N:M)</li>
+                        <li>Modelo Lógico e Físico</li>
+                    </ul>
+                </div>
+                <div class="module-card">
+                    <i class="fas fa-table"></i>
+                    <h3>Módulo 2 — Modelo Relacional</h3>
+                    <ul>
+                        <li>Relações, tuplas e atributos</li>
+                        <li>Chaves primária, estrangeira, candidata e super</li>
+                        <li>Integridade referencial</li>
+                        <li>Álgebra relacional</li>
+                    </ul>
+                </div>
+                <div class="module-card">
+                    <i class="fas fa-layer-group"></i>
+                    <h3>Módulo 3 — Normalização</h3>
+                    <ul>
+                        <li>Dependência funcional</li>
+                        <li>1FN, 2FN e 3FN</li>
+                        <li>Forma Normal de Boyce-Codd (FNBC)</li>
+                        <li>Desnormalização e quando usar</li>
+                    </ul>
+                </div>
+                <div class="module-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Módulo 4 — Transações e ACID</h3>
+                    <ul>
+                        <li>O que é uma transação</li>
+                        <li>Atomicidade, Consistência, Isolamento, Durabilidade</li>
+                        <li>COMMIT, ROLLBACK e SAVEPOINT</li>
+                        <li>Níveis de isolamento e problemas (dirty read, phantom)</li>
+                    </ul>
+                </div>
+                <div class="module-card">
+                    <i class="fas fa-cloud"></i>
+                    <h3>Módulo 5 — NoSQL</h3>
+                    <ul>
+                        <li>Por que NoSQL surgiu e quando usar</li>
+                        <li>Tipos: chave-valor, documento, coluna, grafo</li>
+                        <li>Teorema CAP</li>
+                        <li>MongoDB, Redis, Cassandra - o que a banca cobra</li>
+                    </ul>
+                </div>
+                <div class="module-card bonus">
+                    <i class="fas fa-gift"></i>
+                    <h3>Bônus — Mapas e Questões</h3>
+                    <ul>
+                        <li>Mapas mentais de cada módulo em PDF</li>
+                        <li>+60 questões de bancas comentadas</li>
+                        <li>Cronograma de revisão</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section class="curso-diferenciais">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Por Que Este Curso é Diferente</h2>
+            </div>
+            <div class="diferenciais-grid">
+                <div class="diferencial-card">
+                    <div class="icon-box">
+                        <i class="fas fa-map"></i>
+                    </div>
+                    <h3>Tudo Conectado</h3>
+                    <p>Modelagem, normalização, SQL e NoSQL são ensinados como um sistema — você entende como cada conceito se liga ao outro, o que é o segredo para resolver questões difíceis.</p>
+                </div>
+                <div class="diferencial-card">
+                    <div class="icon-box">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Alinhado às Bancas</h3>
+                    <p>O conteúdo foi mapeado com base nos editais e provas anteriores de FGV, Cebraspe, FCC e Cesgranrio — sem desperdiçar tempo com teoria que não cai.</p>
+                </div>
+                <div class="diferencial-card">
+                    <div class="icon-box">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Revisão Express</h3>
+                    <p>Os mapas mentais permitem revisar <em>todo</em> o conteúdo de Banco de Dados em 20 minutos. Perfeito para a véspera da prova.</p>
+                </div>
+                <div class="diferencial-card">
+                    <div class="icon-box">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Feito por Aprovada</h3>
+                    <p>Não é curso de professor universitário. Foi criado por quem estudou da forma errada, corrigiu o rumo e passou em concurso de TI — e quer te poupar esse caminho.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quebra de Objeções -->
+    <section class="curso-objections">
+        <div class="container">
+            <div class="section-header center">
+                <h2>O Que Está te Impedindo?</h2>
+                <p>Respondo as dúvidas mais comuns com honestidade</p>
+            </div>
+            <div class="objections-list">
+                <div class="objection-item">
+                    <div class="objection-question">
+                        <i class="fas fa-quote-left"></i>
+                        <h4>"BD é muito técnico. Não tenho base de TI."</h4>
+                    </div>
+                    <div class="objection-answer">
+                        <i class="fas fa-check-circle"></i>
+                        <p>O curso começa do zero. Você não precisa saber programar nem ter estudado TI antes. A abordagem é explicar os conceitos <strong>como a banca vai cobrar</strong>, com exemplos práticos em linguagem simples.</p>
+                    </div>
+                </div>
+                <div class="objection-item">
+                    <div class="objection-question">
+                        <i class="fas fa-quote-left"></i>
+                        <h4>"Já estudei esse assunto e não consigo fixar nada."</h4>
+                    </div>
+                    <div class="objection-answer">
+                        <i class="fas fa-check-circle"></i>
+                        <p>O problema geralmente é estudar conceitos soltos, sem ver como se conectam. Os mapas mentais foram desenhados para criar <strong>conexões visuais</strong> que o cérebro retém muito mais facilmente do que textos lineares.</p>
+                    </div>
+                </div>
+                <div class="objection-item">
+                    <div class="objection-question">
+                        <i class="fas fa-quote-left"></i>
+                        <h4>"Meu concurso não tem BD no edital."</h4>
+                    </div>
+                    <div class="objection-answer">
+                        <i class="fas fa-check-circle"></i>
+                        <p>Antes de decidir, confira o edital com atenção. BD costuma aparecer dentro de tópicos como "Tecnologia da Informação", "Sistemas de Informação" ou "Banco de Dados". Se realmente não estiver, este curso pode não ser para você — e tudo bem, por isso existe a garantia de 7 dias.</p>
+                    </div>
+                </div>
+                <div class="objection-item">
+                    <div class="objection-question">
+                        <i class="fas fa-quote-left"></i>
+                        <h4>"Não tenho dinheiro para investir agora."</h4>
+                    </div>
+                    <div class="objection-answer">
+                        <i class="fas fa-check-circle"></i>
+                        <p>O investimento é <strong>R$ 57,00</strong> — menos do que uma revisão de apostila em cursinho. E pode ser parcelado em 5x de R$ 12,62. Considere: quanto vale reprovar por alguns pontos que esse conteúdo poderia ter garantido?</p>
+                    </div>
+                </div>
+                <div class="objection-item">
+                    <div class="objection-question">
+                        <i class="fas fa-quote-left"></i>
+                        <h4>"E se o material não servir para mim?"</h4>
+                    </div>
+                    <div class="objection-answer">
+                        <i class="fas fa-check-circle"></i>
+                        <p>Você tem <strong>7 dias de garantia total</strong>. Acesse, use o material e, se por qualquer razão não gostar, peça o reembolso. 100% do valor devolvido, sem burocracia e sem perguntas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="testimonials" id="depoimentos-curso">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Quem já usou, aprova</h2>
+            </div>
+            <div class="testimonials-image">
+                <img src="assets/1.jpg" alt="Depoimento 1" />
+                <img src="assets/2.jpg" alt="Depoimento 2" />
+                <img src="assets/3.jpg" alt="Depoimento 3" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Oferta -->
+    <section class="offer" id="oferta">
+        <div class="container center-content">
+            <div class="offer-card">
+                <div class="offer-header">
+                    <span class="badge">Oferta por Tempo Limitado</span>
+                    <h3>Banco de Dados para Concursos</h3>
+                    <p>Teoria Dirigida + Questões Comentadas</p>
+                </div>
+                <div class="price-container">
+                    <div class="current-price">
+                        <span class="currency">R$</span>
+                        <span class="amount">57</span>
+                        <span class="cents">,00</span>
+                    </div>
+                    <p class="installments">ou 5x de R$ 12,62</p>
+                </div>
+                <ul class="offer-features">
+                    <li><i class="fas fa-check"></i> Modelagem, normalização, SQL e NoSQL</li>
+                    <li><i class="fas fa-check"></i> Mapas mentais em PDF e imagem HD</li>
+                    <li><i class="fas fa-check"></i> +60 questões de bancas comentadas</li>
+                    <li><i class="fas fa-check"></i> Atualizações gratuitas por 1 ano</li>
+                    <li><i class="fas fa-check"></i> Acesso imediato após o pagamento</li>
+                    <li><i class="fas fa-check"></i> 7 dias de garantia incondicional</li>
+                </ul>
+                <a href="https://pay.kiwify.com.br/yxijzPb" class="cta-button big-cta pulse">Quero Dominar Banco de Dados</a>
+                <div class="guarantee-badge">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Compra 100% Segura · 7 dias de garantia</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Perguntas Frequentes</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Como recebo o acesso?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Imediatamente após a confirmação do pagamento você recebe o link de acesso por e-mail.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Cobre concurso estadual?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim. O conteúdo está alinhado com as bancas FGV, Cebraspe, FCC e Cesgranrio, que organizam a maioria dos concursos estaduais e federais de TI.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Posso acessar pelo celular?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim. O acesso funciona em qualquer dispositivo — computador, tablet ou celular — sem instalar nada.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Por quanto tempo tenho acesso?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>O acesso é vitalício e inclui atualizações gratuitas por 1 ano.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <section class="footer-cta">
+        <div class="container center">
+            <h2>Não deixe Banco de Dados te derrubar na prova.</h2>
+            <p>Invista uma vez. Estude com confiança. Chegue aprovado.</p>
+            <a href="#oferta" class="cta-button pulse">Garantir Meu Acesso</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

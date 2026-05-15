@@ -1,0 +1,292 @@
+/* ===== CURSO PAGES ===== */
+
+/* Hero */
+.curso-hero {
+    min-height: 100vh;
+    background: var(--gradient-hero);
+    display: flex;
+    align-items: center;
+    padding: 120px 0 80px;
+    position: relative;
+    overflow: hidden;
+}
+
+.curso-hero-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.curso-hero-content h1 {
+    font-size: 2.8rem;
+    line-height: 1.2;
+    margin-bottom: 1.2rem;
+}
+
+.curso-hero-sub {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.7;
+}
+
+.curso-hero-bullets {
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.curso-hero-bullets li {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--text-main);
+    font-weight: 500;
+}
+
+.curso-hero-bullets li i {
+    color: var(--secondary-color);
+    flex-shrink: 0;
+}
+
+/* Hero badge box */
+.big-icon-box {
+    background: var(--dark-surface);
+    border: 1px solid rgba(59, 130, 246, 0.2);
+    border-radius: 20px;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    box-shadow: var(--glow);
+}
+
+.big-icon-box > i {
+    font-size: 3.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.big-icon-box h3 {
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.4;
+}
+
+.badge-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.badge-pills span {
+    background: rgba(59, 130, 246, 0.15);
+    color: #60a5fa;
+    border: 1px solid rgba(59, 130, 246, 0.3);
+    border-radius: 50px;
+    padding: 0.3rem 0.8rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+/* For whom */
+.curso-for-whom {
+    padding: 80px 0;
+    background: var(--dark-surface);
+}
+
+.for-whom-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+}
+
+.for-whom-card {
+    background: var(--dark-bg);
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.for-whom-card.yes i {
+    color: var(--secondary-color);
+    font-size: 1.4rem;
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+}
+
+.for-whom-card p {
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+/* Content section */
+.curso-content {
+    padding: 100px 0;
+}
+
+/* Diferenciais */
+.curso-diferenciais {
+    padding: 100px 0;
+    background: var(--dark-surface);
+}
+
+.diferenciais-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.diferencial-card {
+    background: var(--dark-bg);
+    border-radius: 16px;
+    padding: 2rem;
+    border: 1px solid rgba(255,255,255,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.diferencial-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.diferencial-card .icon-box {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    background: rgba(59, 130, 246, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.diferencial-card .icon-box i {
+    color: var(--primary-color);
+    font-size: 1.3rem;
+}
+
+.diferencial-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.6rem;
+}
+
+.diferencial-card p {
+    color: var(--text-muted);
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* Objections */
+.curso-objections {
+    padding: 100px 0;
+}
+
+.objections-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 3rem;
+    max-width: 860px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.objection-item {
+    background: var(--dark-surface);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.06);
+}
+
+.objection-question {
+    padding: 1.4rem 1.8rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    background: rgba(255,255,255,0.02);
+}
+
+.objection-question i.fa-quote-left {
+    color: var(--accent-color);
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+.objection-question h4 {
+    font-size: 1rem;
+    color: var(--text-muted);
+    font-style: italic;
+    font-weight: 500;
+}
+
+.objection-answer {
+    padding: 1.4rem 1.8rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.objection-answer i.fa-check-circle {
+    color: var(--secondary-color);
+    font-size: 1.1rem;
+    flex-shrink: 0;
+    margin-top: 0.15rem;
+}
+
+.objection-answer p {
+    color: var(--text-muted);
+    line-height: 1.7;
+    font-size: 0.97rem;
+}
+
+.objection-answer p strong {
+    color: var(--text-main);
+}
+
+/* Footer CTA */
+.footer-cta {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #0f172a 0%, #172554 100%);
+    border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+.footer-cta h2 {
+    font-size: 2rem;
+    margin-bottom: 0.8rem;
+}
+
+.footer-cta p {
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .curso-hero-container {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .curso-hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .curso-hero-badge-box {
+        display: none;
+    }
+
+    .for-whom-grid,
+    .diferenciais-grid {
+        grid-template-columns: 1fr;
+    }
+}
