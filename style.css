@@ -80,7 +80,10 @@ ul {
 
 /* Buttons */
 .cta-button {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
     padding: 1rem 2rem;
     background: var(--primary-color);
     color: white;
@@ -90,6 +93,11 @@ ul {
     box-shadow: 0 4px 14px 0 rgba(59, 130, 246, 0.39);
 }
 
+.hero-buttons .cta-button {
+    padding: 1.35rem 2.75rem;
+    font-size: 1.25rem;
+}
+
 .cta-button:hover {
     background: var(--primary-dark);
     transform: translateY(-2px);
@@ -97,7 +105,10 @@ ul {
 }
 
 .secondary-button {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
     padding: 1rem 2rem;
     background: transparent;
     color: var(--text-main);
@@ -255,9 +266,28 @@ ul {
 
 .hero-container {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 0.95fr 1.15fr;
     gap: 4rem;
     align-items: center;
+}
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+}
+
+.image-wrapper {
+    position: relative;
+    z-index: 10;
+    max-width: 760px;
+}
+
+.image-wrapper img {
+    width: 110%;
+    max-width: none;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    border: 1px solid rgba(255,255,255,0.1);
 }
 
 .hero-content h1 {
