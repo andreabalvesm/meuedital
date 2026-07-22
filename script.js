@@ -38,11 +38,17 @@ document.addEventListener('DOMContentLoaded', () => {
     
     links.forEach(link => {
         link.addEventListener('click', function(e) {
-            e.preventDefault();
-            
             const targetId = this.getAttribute('href');
             if (targetId === '#') return;
+            if (this.classList.contains('open-signup')) {
+                e.preventDefault();
+                const signupModal = document.getElementById('signupModal');
+                signupModal.classList.add('open');
+                signupModal.setAttribute('aria-hidden', 'false');
+                return;
+            }
             
+            e.preventDefault();
             const targetElement = document.querySelector(targetId);
             if (targetElement) {
                 // Account for fixed navbar height
@@ -56,6 +62,29 @@ document.addEventListener('DOMContentLoaded', () => {
                 });
             }
         });
+    });
+
+    const signupModal = document.getElementById('signupModal');
+    const closeSignupButtons = document.querySelectorAll('.close-signup');
+
+    closeSignupButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            signupModal.classList.remove('open');
+            signupModal.setAttribute('aria-hidden', 'true');
+        });
+    });
+
+    signupModal.addEventListener('click', (e) => {
+        if (e.target === signupModal || e.target.classList.contains('signup-backdrop')) {
+            signupModal.classList.remove('open');
+            signupModal.setAttribute('aria-hidden', 'true');
+        }
+    });
+
+    document.getElementById('signupForm').addEventListener('submit', (event) => {
+        event.preventDefault();
+        // Aqui você pode enviar os dados para sua plataforma de pagamentos ou CRM
+        window.location.href = 'https://pay.kiwify.com.br/yxijzPb';
     });
 
     // Intersection Observer for Entrance Animations

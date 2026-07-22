@@ -3,10 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chega de Estudar TI do Jeito Errado. Veja Só o que Cai de TI para Auditor e Fiscal
-
-</title>
-    <meta name="description" content="Domine o conteúdo de Tecnologia da Informação para concursos públicos com mapas mentais otimizados para memorização.">
+    <title>Planejador de estudos para concursos | acompanhe edital, horas e acertos</title>
+    <meta name="description" content="Organize seu cronograma, acompanhe horas e acertos e veja seu progresso rumo à aprovação com um painel simples e claro.">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,277 +14,344 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-
-    <!-- Navbar -->
     <nav class="navbar">
         <div class="container nav-container">
-            <a href="#" class="logo">Mapas de TI da Deia <span class="dot">.</span></a>
+            <a href="#" class="logo">Meu Edital<span class="dot">.</span></a>
             <ul class="nav-links">
-                <li><a href="#beneficios">Benefícios</a></li>
-                <li><a href="#conteudo">Conteúdo</a></li>
-                <li><a href="#depoimentos">Depoimentos</a></li>
-                <li class="dropdown">
-                    <a href="#">Cursos <span class="arrow">&#9660;</span></a>
-                    <ul class="dropdown-menu">
-                        <li><a href="sql-para-concursos.html">SQL para Concursos</a></li>
-                        <li><a href="banco-de-dados-para-concursos.html">Banco de Dados para Concursos</a></li>
-                    </ul>
-                </li>
+                <li><a href="#como-funciona">Como funciona</a></li>
+                <li><a href="#ciclos">Ciclos</a></li>
+                <li><a href="#indicadores">Indicadores</a></li>
                 <li><a href="#faq">FAQ</a></li>
             </ul>
-            <a href="#oferta" class="cta-button nav-cta">Quero Ser Aprovado</a>
+            <div style="display:flex; gap:0.8rem; align-items:center;">
+                <a href="#oferta" class="secondary-button">Entrar</a>
+                <a href="#oferta" class="cta-button nav-cta dark-cta">Quero assinar</a>
+            </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
     <header class="hero">
         <div class="container hero-container">
             <div class="hero-content">
-                <span class="badge">Atualizado 2025/2026</span>
-                <h1>Domine SQL e conteúdos de TI <h2>para concursos com mapas mentais otimizados para memorização. <br><br>
-                <span class="highlight">Mapas Mentais irão ajudar na sua revisão.</span></h1>
-<p>Você estuda horas, mas na hora de revisar… onde foi parar aquele conteúdo? Anotações espalhadas e 
-    resumos confusos. Com os Mapas de TI da Deia, cada tema que cai nas provas 
-    está organizado de forma clara, visual e direta, para você revisar em minutos e fixar o conteúdo.</p>
-               
-                
+                <span class="badge">Planejador de estudos e cronograma para concursos</span>
+                <h1>Organize seu plano de estudos e siga o <span class="marker">edital</span> com mais clareza.</h1>
+                <p>Use um painel simples para registrar horas, acompanhar o avanço e ver o que ainda falta — sem depender de planilhas ou memória.</p>
                 <div class="hero-buttons">
-                    <a href="#oferta" class="cta-button pulse">Garantir Meu Acesso Agora</a>
-                    <a href="#conteudo" class="secondary-button">Ver Conteúdo</a>
+                    <a href="#oferta" class="cta-button">Quero assinar agora</a>
+                    <a href="#como-funciona" class="secondary-button">Ver como funciona</a>
                 </div>
-                <div class="trusted-by">
-                  <!--  <p>Utilizado por +5.000 aprovados</p> -->  
-                    <div class="stars">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                    </div>
-                </div>
+                <ul class="feature-cards">
+                    <li class="mini-card"><strong>Ficha 01</strong><span>Acertos<br>por disciplina e por prova</span></li>
+                    <li class="mini-card"><strong>Ficha 02</strong><span>Horas<br>registradas e acumuladas</span></li>
+                    <li class="mini-card"><strong>Ficha 03</strong><span>Cronograma<br>seguindo o edital</span></li>
+                </ul>
             </div>
-            <div class="hero-image">
-                <div class="image-wrapper">
-                    <img src="assets/mindmap_mockup.png" alt="Mapas Mentais de TI no Tablet" class="float-animation">
-                    <div class="card-floating card-1">
-                        <i class="fas fa-database"></i>
-                        <div>
-                            <h4>Bancos de Dados</h4>
-                            <p>SQL, NoSQL, Modelagem</p>
+
+            <div class="hero-media">
+                <div class="sidebar-dots">
+                    <span class="dot-vert"></span>
+                    <span class="dot-vert"></span>
+                    <span class="dot-vert"></span>
+                    <span class="dot-vert"></span>
+                    <span class="dot-vert"></span>
+                </div>
+                <div class="hero-dashboard">
+                    <div class="dashboard-card">
+                        <div class="dashboard-header">
+                            <span class="eyebrow">Indicadores de progresso</span>
+                            <h3>Acertos, horas e evolução em um só lugar</h3>
                         </div>
-                    </div>
-                    <div class="card-floating card-2">
-                        <i class="fas fa-network-wired"></i>
-                        <div>
-                            <h4>Redes</h4>
-                            <p>TCP/IP, Segurança</p>
+                        <div class="dashboard-pill-row">
+                            <div class="pill active">Cronograma</div>
+                            <div class="pill">Horas</div>
+                            <div class="pill">Acertos</div>
+                        </div>
+                        <div class="dashboard-graph">
+                            <div class="graph-row">
+                                <div>
+                                    <strong>68%</strong>
+                                    <span>Edital concluído</span>
+                                </div>
+                                <div class="graph-bar"><span style="width: 68%"></span></div>
+                            </div>
+                            <div class="graph-row">
+                                <div>
+                                    <strong>82%</strong>
+                                    <span>Acertos da semana</span>
+                                </div>
+                                <div class="graph-bar"><span style="width: 82%"></span></div>
+                            </div>
+                            <div class="graph-row">
+                                <div>
+                                    <strong>14h</strong>
+                                    <span>Horas estudadas</span>
+                                </div>
+                                <div class="graph-bar"><span style="width: 65%"></span></div>
+                            </div>
+                        </div>
+                        <div class="dashboard-summary">
+                            <div class="summary-card">
+                                <span>Foco</span>
+                                <strong>Prioriza o edital</strong>
+                            </div>
+                            <div class="summary-card">
+                                <span>Clareza</span>
+                                <strong>Sem planilhas confusas</strong>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-        <div class="hero-bg-glow"></div>
     </header>
 
-    <!-- Pain Points (Agitation) -->
-    <section class="pain-points" id="problema">
+    <section class="trust-bar">
+        <div class="container trust-row">
+            <span>Mais controle da rotina</span>
+            <span>Indicadores claros de evolução</span>
+            <span>Foco no cronograma do edital</span>
+        </div>
+    </section>
+
+    <section class="metrics" id="indicadores">
         <div class="container">
             <div class="section-header center">
-                <h2>Você se sente assim ao estudar TI?</h2>
-                <p>A matéria é gigante, complexa e difícil de revisar.</p>
+                <span class="eyebrow">Indicadores que fazem diferença</span>
+                <h2>Acompanhe seu progresso em tempo real e ajuste sua rotina para ser aprovado.</h2>
+                <p>O sistema transforma seus dados de estudo em uma visão prática para manter o ritmo, corrigir o rumo e evitar improviso.</p>
             </div>
-            <div class="pain-grid">
-                <div class="pain-card">
-                    <div class="icon-box danger">
-                        <i class="fas fa-brain"></i>
-                    </div>
-                    <h3>Sobrecarga de Informação</h3>
-                    <p>São milhares de páginas de PDF e horas de videoaulas que parecem não ter fim.</p>
-                </div>
-                <div class="pain-card">
-                    <div class="icon-box danger">
-                        <i class="fas fa-clock"></i>
-                    </div>
-                    <h3>Falta de Tempo</h3>
-                    <p>Você trabalha, tem família e precisa otimizar cada minuto do seu estudo.</p>
-                </div>
-                <div class="pain-card">
-                    <div class="icon-box danger">
-                        <i class="fas fa-history"></i>
-                    </div>
-                    <h3>Curva de Esquecimento</h3>
-                    <p>O que você estuda hoje, esquece semana que vem por falta de revisão eficiente.</p>
-                </div>
+            <div class="metrics-grid">
+                <article class="metric-card">
+                    <div class="metric-icon"><i class="fas fa-bullseye"></i></div>
+                    <h3>Acertos por questão</h3>
+                    <p>Acompanhe seu desempenho por assunto e identifique padrões de erro.</p>
+                </article>
+                <article class="metric-card">
+                    <div class="metric-icon"><i class="fas fa-clock"></i></div>
+                    <h3>Horas registradas</h3>
+                    <p>Monitore seu volume de estudo e mantenha a constância ao longo do edital.</p>
+                </article>
+                <article class="metric-card">
+                    <div class="metric-icon"><i class="fas fa-calendar-check"></i></div>
+                    <h3>Cronograma do edital</h3>
+                    <p>Veja o que já foi concluído e o que ainda precisa entrar na rotina.</p>
+                </article>
+                <article class="metric-card">
+                    <div class="metric-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Progresso real</h3>
+                    <p>Entenda se você está avançando de forma consistente ou precisa ajustar.</p>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Solution -->
-    <section class="solution" id="beneficios">
-        <div class="container solution-container">
-            <div class="solution-image">
-                <!-- Abstract visual representation using CSS shapes or another mockup if available -->
-                <div class="solution-visual">
-                    <div class="circle c1"></div>
-                    <div class="circle c2"></div>
-                    <div class="glass-card">
-                        <i class="fas fa-check-circle"></i>
-                        <span>Revisão em 10min</span>
-                    </div>
+    <section class="demo-section">
+        <div class="container demo-grid">
+            <div class="demo-card demo-card-large">
+                <div class="section-header">
+                    <span class="eyebrow">Painel do produto</span>
+                    <h2>Veja o cronograma, as horas e os indicadores em ação.</h2>
+                </div>
+                <div class="mockup-wrap">
+                    <img src="assets/2.png" alt="Mockup do painel de acompanhamento" />
                 </div>
             </div>
-            <div class="solution-content">
-                <span class="sub-title">Veja o que os aprovados fazem diferente</span>
-                <h2>Do Edital à Aprovação, <br>Sem Perder Tempo com o que Não Cai</h2>
-                <br>
-                <p>Mapas mentais criados por quem já passou em concurso de TI. Com o conteúdo certo, no formato que seu cérebro retém.</p>
-                <br>
+            <div class="demo-card">
+                <div class="section-header">
+                    <span class="eyebrow">Componente React</span>
+                    <h2>Exemplo visual de peso das disciplinas</h2>
+                </div>
+                <div class="discipline-preview">
+                    <div class="discipline-item">
+                        <div class="discipline-top">
+                            <span>Arquitetura de Desenvolvimento</span>
+                            <strong>37 pts</strong>
+                        </div>
+                        <div class="progress-bar"><span style="width:25%"></span></div>
+                    </div>
+                    <div class="discipline-item">
+                        <div class="discipline-top">
+                            <span>Serviços e Gerenciamento de Redes</span>
+                            <strong>35 pts</strong>
+                        </div>
+                        <div class="progress-bar"><span style="width:23.6%"></span></div>
+                    </div>
+                    <div class="discipline-item">
+                        <div class="discipline-top">
+                            <span>Banco de Dados</span>
+                            <strong>13 pts</strong>
+                        </div>
+                        <div class="progress-bar"><span style="width:8.8%"></span></div>
+                    </div>
+                    <div class="discipline-item">
+                        <div class="discipline-top">
+                            <span>Segurança da Informação</span>
+                            <strong>13 pts</strong>
+                        </div>
+                        <div class="progress-bar"><span style="width:8.8%"></span></div>
+                    </div>
+                </div>
+                <a href="PesoDisciplinas.jsx" class="secondary-button demo-link">Abrir arquivo React</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="steps" id="como-funciona">
+        <div class="container">
+            <div class="section-header center">
+                <span class="eyebrow">Como funciona</span>
+                <h2>Em 3 passos, você transforma o estudo em uma rotina mais previsível e consistente.</h2>
+            </div>
+            <div class="hero-highlights">
+                <article class="highlight-card">
+                    <div class="step-icon"><i class="fas fa-list-check"></i></div>
+                    <h3>1. Organiza o edital</h3>
+                    <p>Você define prioridades, monta o cronograma e vê claramente o que merece atenção.</p>
+                </article>
+                <article class="highlight-card">
+                    <div class="step-icon"><i class="fas fa-pen-ruler"></i></div>
+                    <h3>2. Registra cada sessão</h3>
+                    <p>Horas, questões e revisões entram no sistema rapidamente, sem virar mais uma tarefa.</p>
+                </article>
+                <article class="highlight-card">
+                    <div class="step-icon"><i class="fas fa-eye"></i></div>
+                    <h3>3. Acompanhe a evolução</h3>
+                    <p>Você vê acertos, avanço e o que precisa ajustar antes da prova.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="objections" id="objecoes">
+        <div class="container">
+            <div class="section-header center">
+                <span class="eyebrow">Mais controle</span>
+                <h2>Saiba exatamente o que já estudou, o que ainda falta e onde seu foco precisa voltar.</h2>
+            </div>
+            <div class="objection-grid">
+                <article class="objection-card">
+                    <h3>“Eu não tenho tempo.”</h3>
+                    <p>O sistema foi pensado para registrar em poucos minutos e manter a rotina organizada sem virar mais uma tarefa.</p>
+                </article>
+                <article class="objection-card">
+                    <h3>“Eu não sei se vou manter.”</h3>
+                    <p>Com o acompanhamento visual de horas e progresso, fica mais fácil manter a consistência.</p>
+                </article>
+                <article class="objection-card">
+                    <h3>“Eu preciso de algo simples.”</h3>
+                    <p>A proposta é simplificar o acompanhamento: você registra, acompanha e entende o que precisa melhorar.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container features-grid">
+            <div class="feature-copy">
+                <span class="eyebrow">O que o sistema entrega</span>
+                <h2>Mais organização para quem está seguindo um edital e precisa ver evolução de verdade.</h2>
+                <p>Você não precisa depender só de anotações ou planilhas dispersas. O sistema centraliza o acompanhamento do seu estudo.</p>
                 <ul class="feature-list">
-                                        <li>
-                        <i class="fas fa-project-diagram"></i>
-                        <div>
-                            <strong>Conexões Lógicas</strong>
-                            <p>Veja como Banco de Dados, Data Warehouse e Business Intelligence se conectam. Entender o todo fixa mais que decorar partes.</p>                        </div>
-                    </li>
-                    <li>
-                        <i class="fas fa-bullseye"></i>
-                        <div>
-                            <strong>Foco no que Cai</strong>
-                            <p>Mapeamos as bancas (FGV, Cebraspe, FCC) para destacar o essencial.</p>
-                        </div>
-                    </li>
-                    <li>
-                        <i class="fas fa-bolt"></i>
-                        <div>
-                            <strong>Revisão Turbo</strong>
-                            <p>Revise todo o edital em horas, não meses.</p>
-                        </div>
-                    </li>
+                    <li><i class="fas fa-check"></i> Acompanhamento do cronograma do edital</li>
+                    <li><i class="fas fa-check"></i> Registro de horas estudadas e metas diárias</li>
+                    <li><i class="fas fa-check"></i> Indicadores de acertos e evolução por assunto</li>
                 </ul>
             </div>
-        </div>
-    </section>
-
-    <!-- Content List -->
-    <section class="content-breakdown" id="conteudo">
-        <div class="container">
-            <div class="section-header center">
-                <h2>O Que Você Vai Receber</h2>
-                <p>Cobertura completa dos principais editais de TI.</p>
-            </div>
-            <div class="modules-grid">
-                <div class="module-card">
-                    <i class="fas fa-server"></i>
-                    <h3>Dados e Inteligência</h3>
-                    <ul>
-                        <li>Fluência em Dados</li>
-                        <li>Arquitetura de Big Data</li>
-                        <li>Business Intelligence</li>
-                        <li>Repositório de Dados ( Data Warehouse, Data Lake, Data Mart ...) </li>
-                        <li>Machine Learning (Aprendizado de Máquina) </li>
-                    </ul>
+            <div class="feature-panel">
+                <div class="panel-item">
+                    <strong>Planejamento</strong>
+                    <p>Organize fases, matérias e prazos do concurso.</p>
                 </div>
-                <div class="module-card">
-                    <i class="fas fa-code"></i>
-                    <h3>Gestão e Metodologias</h3>
-                    <ul>
-                        <li>Metodologia Ágil </li>
-                        <li>KANBAN</li>
-                    
-                     </ul>
+                <div class="panel-item">
+                    <strong>Execução</strong>
+                    <p>Registre suas horas e acompanhe sua rotina de forma prática.</p>
                 </div>
-                <div class="module-card">
-                    <i class="fas fa-shield-alt"></i>
-                    <h3>Segurança</h3>
-                    <ul>
-                        <li>Criptografia</li>
-                        <li>VPN, Firewall, IDS/IPS</li>
-                        <li>LGPD e ISO 27001</li>
-                    </ul>
-                </div>
-                <div class="module-card">
-                    <i class="fas fa-database"></i>
-                    <h3>Banco de Dados </h3>
-                    <ul>
-                        <li>SQL e NoSQL</li>
-                        <li>Fundamentos de banco de dados </li>
-                        <li>Transações e ACID </li>
-                    </ul>
-                </div>
-                <div class="module-card">
-                    <i class="fas fa-tasks"></i>
-                    <h3>Governança</h3>
-                    <ul>
-                        <li>ITIL 4</li>
-                        <li>COBIT 2019</li>
-                        <li>PMBOK e Scrum</li>
-                    </ul>
-                     <ul>
-                        <li>TCP/IP e OSI </li>
-                        <li>Cloud Computing </li>
-                        <li>Virtualização</li>
-                    </ul>
-                </div>
-                 <div class="module-card bonus">
-                    <i class="fas fa-gift"></i>
-                    <h3>Bônus Exclusivos</h3>
-                    <ul>
-                       <!--  <li>Flashcards Anki</li> --> 
-                        <li>Cronograma de Estudos</li>
-                    </ul>
+                <div class="panel-item">
+                    <strong>Resultados</strong>
+                    <p>Veja acertos, progresso e o que precisa ser ajustado.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Social Proof -->
     <section class="testimonials" id="depoimentos">
         <div class="container">
-             <div class="section-header center">
-                <h2>Quem usa, aprova</h2>
+            <div class="section-header center">
+                <span class="eyebrow">Resultados reais</span>
+                <h2>Quem usa o sistema percebe a diferença na rotina e no controle do estudo.</h2>
             </div>
-            <div class="testimonials-image">
-                <img src="assets/1.jpg" alt="Depoimento 1" />
-                <img src="assets/2.jpg" alt="Depoimento 2" />
-                <img src="assets/3.jpg" alt="Depoimento 3" />
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>“Eu passei a ver claramente quanto estava estudando e onde eu estava errando.”</p>
+                </div>
+                <div class="testimonial-card">
+                    <p>“O sistema me ajudou a manter o cronograma sem depender só de memória.”</p>
+                </div>
+                <div class="testimonial-card">
+                    <p>“O acompanhamento de horas e acertos fez toda a diferença na minha rotina.”</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Offer / Pricing -->
     <section class="offer" id="oferta">
-        <div class="container center-content">
+        <div class="container">
             <div class="offer-card">
-                <div class="offer-header">
-                    <h3>Acesso Imediato</h3>
-                    <p>O pacote completo com todas as atualizações</p>
-                </div>
+                <span class="offer-tag">Plano de assinatura</span>
+                <h3>Tenha um painel claro do seu estudo e siga seu plano com mais foco.</h3>
+                <p>Assine o sistema que organiza seu cronograma, registra horas e acompanha seus acertos de forma prática e objetiva.</p>
                 <div class="price-container">
-                   <!--  <span class="old-price">R$ 297,00</span> --> 
                     <div class="current-price">
                         <span class="currency">R$</span>
-                        <span class="amount">57</span>
+                        <span class="amount">149</span>
                         <span class="cents">,00</span>
                     </div>
-                    <p class="installments">ou 5x de R$ 12,62</p>
+                    <p class="installments">por mês ou 3x de R$ 53,00</p>
                 </div>
                 <ul class="offer-features">
-                    <li><i class="fas fa-check"></i> +100 páginas de Mapas Mentais</li>
-                    <li><i class="fas fa-check"></i> Formatos PDF e Imagem Alta Resolução</li>
-                    <li><i class="fas fa-check"></i> Atualizações Gratuitas por 1 ano</li>
-                    <li><i class="fas fa-check"></i>  Bônus: Videoaulas de Resolução de Questões de SQL para Concursos  </li>
-                    <li><i class="fas fa-check"></i> 7 Dias de Garantia</li>
+                    <li><i class="fas fa-check"></i> Cronograma conectado ao seu edital</li>
+                    <li><i class="fas fa-check"></i> Registro rápido de horas de estudo</li>
+                    <li><i class="fas fa-check"></i> Indicadores de acertos por assunto</li>
+                    <li><i class="fas fa-check"></i> Painel visual claro para sua rotina</li>
+                    <li><i class="fas fa-check"></i> Garantia de satisfação de 7 dias</li>
                 </ul>
-                <a href="https://pay.kiwify.com.br/yxijzPb" class="cta-button big-cta pulse">Quero Acessar Agora</a>
-                <div class="guarantee-badge">
-                    <i class="fas fa-shield-alt"></i>
-                    <span>Compra 100% Segura</span>
-                </div>
+                <a href="#oferta" class="cta-button big-cta pulse open-signup">Quero assinar agora</a>
             </div>
         </div>
     </section>
 
-    <!-- FAQ -->
+    <div class="signup-modal" id="signupModal" aria-hidden="true">
+        <div class="signup-backdrop"></div>
+        <div class="signup-card">
+            <button type="button" class="close-signup" aria-label="Fechar formulário">×</button>
+            <div class="signup-header">
+                <span class="eyebrow">Cadastro rápido</span>
+                <h2>Finalize sua inscrição em poucos segundos</h2>
+                <p>Preencha os dados abaixo e siga para o pagamento com segurança.</p>
+            </div>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="signupName">Nome completo</label>
+                    <input type="text" id="signupName" name="name" placeholder="Seu nome" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupEmail">E-mail</label>
+                    <input type="email" id="signupEmail" name="email" placeholder="seu@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupPhone">Telefone</label>
+                    <input type="tel" id="signupPhone" name="phone" placeholder="(00) 00000-0000" required>
+                </div>
+                <button type="submit" class="cta-button big-cta">Continuar para pagamento</button>
+            </form>
+        </div>
+    </div>
+
     <section class="faq" id="faq">
         <div class="container">
             <div class="section-header center">
-                <h2>Perguntas Frequentes</h2>
+                <span class="eyebrow">FAQ</span>
+                <h2>Perguntas frequentes</h2>
             </div>
             <div class="faq-list">
                 <div class="faq-item">
@@ -295,7 +360,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="faq-answer">
-                        <p>Imediatamente após a confirmação do pagamento, você receberá um e-mail com os dados de acesso à nossa plataforma exclusiva.</p>
+                        <p>Imediatamente após a confirmação do pagamento, você recebe um e-mail com os dados de acesso à plataforma.</p>
                     </div>
                 </div>
                 <div class="faq-item">
@@ -329,7 +394,6 @@
         </div>
     </section>
 
-    <!-- Footer -->
     <footer>
         <div class="container footer-content">
             <div class="footer-logo">
