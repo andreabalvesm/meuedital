@@ -3,7 +3,7 @@
     --brand-hover: #8B5CF6;
     --brand-soft: #EDE9FE;
     --brand-wash: #F5F3FF;
-    --bg: #F8FAFC;
+    --bg: #F1EDE2;
     --surface: #FFFFFF;
     --surface-muted: #F1F5F9;
     --text: #0F172A;
@@ -138,9 +138,24 @@ img {
 }
 
 .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
     font-size: 1.35rem;
     font-weight: 700;
     font-family: var(--font-heading);
+}
+
+.logo-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, var(--brand), var(--brand-hover));
+    color: #fff;
+    font-size: 0.95rem;
 }
 
 .dot {
