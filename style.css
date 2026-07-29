@@ -628,6 +628,10 @@ img {
     gap: 1.2rem;
 }
 
+.metrics-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
 .metric-card,
 .result-card,
 .objection-card {
